@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_blocks_product_grids",
+  "info": { "displayName": "Product Grid" },
+  "attributes": {
+    "title": { "type": "string", "required": true },
+    "source": { "type": "enumeration", "enum": ["category", "collection", "manual"], "required": true },
+    "category": { "type": "relation", "relation": "oneToOne", "target": "api::category.category" },
+    "collection": { "type": "relation", "relation": "oneToOne", "target": "api::collection.collection" },
+    "products": { "type": "relation", "relation": "oneToMany", "target": "api::product.product" },
+    "columns_desktop": { "type": "integer", "default": 4 },
+    "columns_tablet": { "type": "integer", "default": 2 },
+    "columns_mobile": { "type": "integer", "default": 1 },
+    "show_filters": { "type": "boolean", "default": true },
+    "pagination_mode": { "type": "enumeration", "enum": ["pagination", "infinite_scroll"], "default": "pagination" }
+  }
+}

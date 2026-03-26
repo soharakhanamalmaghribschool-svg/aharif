@@ -1,0 +1,10 @@
+{
+  "collectionName": "components_shared_buttons",
+  "info": { "displayName": "Button" },
+  "attributes": {
+    "label": { "type": "string", "required": true },
+    "url": { "type": "string" },
+    "variant": { "type": "enumeration", "enum": ["primary", "secondary", "ghost"], "default": "primary" },
+    "full_width": { "type": "boolean", "default": false }
+  }
+}

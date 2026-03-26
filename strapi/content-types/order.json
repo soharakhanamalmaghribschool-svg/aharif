@@ -1,0 +1,20 @@
+{
+  "kind": "collectionType",
+  "collectionName": "orders",
+  "info": { "singularName": "order", "pluralName": "orders", "displayName": "Order" },
+  "options": { "draftAndPublish": false },
+  "attributes": {
+    "order_number": { "type": "string", "required": true, "unique": true },
+    "user": { "type": "relation", "relation": "manyToOne", "target": "plugin::users-permissions.user" },
+    "guest_email": { "type": "email" },
+    "items": { "type": "json", "required": true },
+    "subtotal": { "type": "decimal", "required": true },
+    "shipping": { "type": "decimal", "required": true },
+    "tax": { "type": "decimal", "required": true },
+    "total": { "type": "decimal", "required": true },
+    "shipping_address": { "type": "json", "required": true },
+    "payment_status": { "type": "enumeration", "enum": ["pending", "paid", "failed", "refunded"], "default": "pending" },
+    "fulfillment_status": { "type": "enumeration", "enum": ["unfulfilled", "processing", "shipped", "delivered", "cancelled"], "default": "unfulfilled" },
+    "tracking_number": { "type": "string" }
+  }
+}
