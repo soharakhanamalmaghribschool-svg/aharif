@@ -1,0 +1,8 @@
+{
+  "collectionName": "components_shared_badges",
+  "info": { "displayName": "Badge" },
+  "attributes": {
+    "type": { "type": "enumeration", "enum": ["sale", "new", "out_of_stock", "low_stock"] },
+    "text": { "type": "string" }
+  }
+}

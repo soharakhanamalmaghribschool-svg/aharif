@@ -1,0 +1,8 @@
+{
+  "collectionName": "components_shared_rating_stars",
+  "info": { "displayName": "Rating Stars" },
+  "attributes": {
+    "value": { "type": "decimal", "required": true },
+    "count": { "type": "integer" }
+  }
+}

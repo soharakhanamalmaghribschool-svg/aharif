@@ -1,0 +1,14 @@
+{
+  "kind": "collectionType",
+  "collectionName": "collections",
+  "info": { "singularName": "collection", "pluralName": "collections", "displayName": "Collection" },
+  "options": { "draftAndPublish": true },
+  "attributes": {
+    "title": { "type": "string", "required": true },
+    "slug": { "type": "uid", "targetField": "title", "required": true },
+    "description": { "type": "text" },
+    "banner_image": { "type": "media", "multiple": false, "allowedTypes": ["images"] },
+    "products": { "type": "relation", "relation": "manyToMany", "target": "api::product.product" },
+    "type": { "type": "enumeration", "enum": ["new_arrivals", "best_sellers", "seasonal", "editor_pick"] }
+  }
+}
