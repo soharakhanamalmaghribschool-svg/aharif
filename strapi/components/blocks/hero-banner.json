@@ -1,0 +1,11 @@
+{
+  "collectionName": "components_blocks_hero_banners",
+  "info": { "displayName": "Hero Banner" },
+  "attributes": {
+    "heading": { "type": "string", "required": true },
+    "subheading": { "type": "text" },
+    "media": { "type": "media", "multiple": false, "allowedTypes": ["images", "videos"] },
+    "primary_cta": { "type": "component", "component": "shared.button" },
+    "secondary_cta": { "type": "component", "component": "shared.button" }
+  }
+}

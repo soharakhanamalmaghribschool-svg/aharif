@@ -1,0 +1,16 @@
+{
+  "kind": "collectionType",
+  "collectionName": "reviews",
+  "info": { "singularName": "review", "pluralName": "reviews", "displayName": "Review" },
+  "options": { "draftAndPublish": true },
+  "attributes": {
+    "product": { "type": "relation", "relation": "manyToOne", "target": "api::product.product", "required": true },
+    "user": { "type": "relation", "relation": "manyToOne", "target": "plugin::users-permissions.user" },
+    "guest_name": { "type": "string" },
+    "rating": { "type": "integer", "min": 1, "max": 5, "required": true },
+    "title": { "type": "string" },
+    "comment": { "type": "text" },
+    "verified_purchase": { "type": "boolean", "default": false },
+    "status": { "type": "enumeration", "enum": ["pending", "approved", "rejected"], "default": "pending" }
+  }
+}

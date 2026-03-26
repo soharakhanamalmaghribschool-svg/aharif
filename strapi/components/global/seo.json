@@ -1,0 +1,11 @@
+{
+  "collectionName": "components_global_seos",
+  "info": { "displayName": "SEO" },
+  "attributes": {
+    "title": { "type": "string", "required": true },
+    "description": { "type": "text" },
+    "canonical_url": { "type": "string" },
+    "og_image": { "type": "media", "multiple": false, "allowedTypes": ["images"] },
+    "no_index": { "type": "boolean", "default": false }
+  }
+}

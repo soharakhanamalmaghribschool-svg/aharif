@@ -1,0 +1,10 @@
+{
+  "collectionName": "components_blocks_promo_banners",
+  "info": { "displayName": "Promo Banner" },
+  "attributes": {
+    "message": { "type": "string", "required": true },
+    "coupon_code": { "type": "string" },
+    "cta": { "type": "component", "component": "shared.button" },
+    "expires_at": { "type": "datetime" }
+  }
+}

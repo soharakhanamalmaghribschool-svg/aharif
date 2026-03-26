@@ -1,0 +1,10 @@
+{
+  "collectionName": "components_global_footers",
+  "info": { "displayName": "Footer" },
+  "attributes": {
+    "link_groups": { "type": "json", "required": true },
+    "social_links": { "type": "json" },
+    "contact_email": { "type": "email" },
+    "copyright": { "type": "string", "required": true }
+  }
+}
