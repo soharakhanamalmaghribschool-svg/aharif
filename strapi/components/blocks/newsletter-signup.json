@@ -1,0 +1,9 @@
+{
+  "collectionName": "components_blocks_newsletter_signups",
+  "info": { "displayName": "Newsletter Signup" },
+  "attributes": {
+    "heading": { "type": "string", "required": true },
+    "subheading": { "type": "text" },
+    "incentive_text": { "type": "string" }
+  }
+}

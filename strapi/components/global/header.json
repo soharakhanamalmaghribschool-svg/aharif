@@ -1,0 +1,11 @@
+{
+  "collectionName": "components_global_headers",
+  "info": { "displayName": "Header" },
+  "attributes": {
+    "logo": { "type": "media", "multiple": false, "allowedTypes": ["images"] },
+    "nav_links": { "type": "json", "required": true },
+    "show_search": { "type": "boolean", "default": true },
+    "show_cart": { "type": "boolean", "default": true },
+    "announcement": { "type": "string" }
+  }
+}

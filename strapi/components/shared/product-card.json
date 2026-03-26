@@ -1,0 +1,10 @@
+{
+  "collectionName": "components_shared_product_cards",
+  "info": { "displayName": "Product Card" },
+  "attributes": {
+    "show_category": { "type": "boolean", "default": true },
+    "show_rating": { "type": "boolean", "default": true },
+    "show_stock": { "type": "boolean", "default": true },
+    "aspect_ratio": { "type": "enumeration", "enum": ["4:5", "1:1"], "default": "4:5" }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "collectionType",
+  "collectionName": "pages",
+  "info": { "singularName": "page", "pluralName": "pages", "displayName": "Page" },
+  "options": { "draftAndPublish": true },
+  "attributes": {
+    "title": { "type": "string", "required": true },
+    "slug": { "type": "uid", "targetField": "title", "required": true },
+    "seo": { "type": "component", "component": "global.seo", "repeatable": false },
+    "blocks": {
+      "type": "dynamiczone",
+      "components": [
+        "blocks.hero-banner",
+        "blocks.product-grid",
+        "blocks.featured-collection",
+        "blocks.testimonials",
+        "blocks.promo-banner",
+        "blocks.newsletter-signup"
+      ],
+      "min": 3,
+      "max": 12
+    }
+  }
+}
